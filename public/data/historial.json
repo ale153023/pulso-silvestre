@@ -14,14 +14,14 @@
       "semana": "2026-W47",
       "inicio": "2026-11-16",
       "consultas": 3739818
+    },
+    {
+      "semana": "2026-W48",
+      "inicio": "2026-11-23",
+      "consultas": 3786313
     }
   ],
   "naturalista-mx": [
-    {
-      "semana": "2026-W40",
-      "inicio": "2026-09-28",
-      "consultas": 19881
-    },
     {
       "semana": "2026-W41",
       "inicio": "2026-10-05",
@@ -56,14 +56,14 @@
       "semana": "2026-W47",
       "inicio": "2026-11-16",
       "consultas": 21342
+    },
+    {
+      "semana": "2026-W48",
+      "inicio": "2026-11-23",
+      "consultas": 21016
     }
   ],
   "inat-abejas": [
-    {
-      "semana": "2026-W40",
-      "inicio": "2026-09-28",
-      "consultas": 15876
-    },
     {
       "semana": "2026-W41",
       "inicio": "2026-10-05",
@@ -98,14 +98,14 @@
       "semana": "2026-W47",
       "inicio": "2026-11-16",
       "consultas": 3685
+    },
+    {
+      "semana": "2026-W48",
+      "inicio": "2026-11-23",
+      "consultas": 3627
     }
   ],
   "inat-murcielagos": [
-    {
-      "semana": "2026-W40",
-      "inicio": "2026-09-28",
-      "consultas": 353
-    },
     {
       "semana": "2026-W41",
       "inicio": "2026-10-05",
@@ -140,6 +140,11 @@
       "semana": "2026-W47",
       "inicio": "2026-11-16",
       "consultas": 277
+    },
+    {
+      "semana": "2026-W48",
+      "inicio": "2026-11-23",
+      "consultas": 142
     }
   ]
 }
