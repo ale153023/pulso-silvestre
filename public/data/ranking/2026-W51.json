@@ -1,0 +1,118 @@
+{
+  "semana": {
+    "id": "2026-W51",
+    "inicio": "2026-12-14",
+    "fin": "2026-12-20",
+    "etiqueta": "Semana del 14 al 20 de diciembre de 2026"
+  },
+  "metodoVersion": 3,
+  "cerrada": true,
+  "datosIlustrativos": false,
+  "generadoEn": "2026-12-21T21:04:24Z",
+  "items": [
+    {
+      "baseId": "gbif-mx",
+      "posicion": 1,
+      "consultas": 3709710,
+      "indice": 99,
+      "variacionPct": 1,
+      "estado": "ok"
+    },
+    {
+      "baseId": "inat-murcielagos",
+      "posicion": 2,
+      "consultas": 157,
+      "indice": 98,
+      "variacionPct": 5,
+      "estado": "ok"
+    },
+    {
+      "baseId": "naturalista-mx",
+      "posicion": 3,
+      "consultas": 19791,
+      "indice": 97,
+      "variacionPct": -1,
+      "estado": "ok"
+    },
+    {
+      "baseId": "inat-abejas",
+      "posicion": 4,
+      "consultas": 2456,
+      "indice": 69,
+      "variacionPct": 0,
+      "estado": "ok"
+    },
+    {
+      "baseId": "ebird",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    },
+    {
+      "baseId": "movebank",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    },
+    {
+      "baseId": "xeno-canto",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    },
+    {
+      "baseId": "wildlife-insights",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    },
+    {
+      "baseId": "globi",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    },
+    {
+      "baseId": "lila-bc",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    },
+    {
+      "baseId": "nabat",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    },
+    {
+      "baseId": "bumble-bee-watch",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    },
+    {
+      "baseId": "biml",
+      "posicion": null,
+      "consultas": null,
+      "indice": null,
+      "variacionPct": null,
+      "estado": "sin_dato"
+    }
+  ]
+}
